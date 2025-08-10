@@ -3,13 +3,13 @@
 	"id": "auto-login-luckyvn",
 	"version": "${version}",
 	"name": "Auto Login LuckyVN",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Mot ban mod tu dong dang nhap cho may chu Minecraft yeu cau xac thuc bang mat khau tai mot vi tri cu the hoac khi nhan duoc tin nhan tro chuyen",
 	"authors": [
-		"Me!"
+		"MajinBuu2k4"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/MajinBuu2k4/auto-login-luckyvn"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/auto-login-luckyvn/icon.png",
@@ -20,22 +20,16 @@
 		],
 		"client": [
 			"com.vanphuc.autologin.AutoLoginLuckyVNClient"
+		],
+		"modmenu": [
+			"com.vanphuc.autologin.ModMenuIntegration"
 		]
 	},
-	"mixins": [
-		"auto-login-luckyvn.mixins.json",
-		{
-			"config": "auto-login-luckyvn.client.mixins.json",
-			"environment": "client"
-		}
-	],
 	"depends": {
-		"fabricloader": ">=0.17.2",
+		"fabricloader": ">=0.16.10",
 		"minecraft": "~1.21.4",
 		"java": ">=21",
-		"fabric-api": "*"
-	},
-	"suggests": {
-		"another-mod": "*"
+		"fabric-api": "*",
+		"modmenu": ">=13.0.3"
 	}
 }
